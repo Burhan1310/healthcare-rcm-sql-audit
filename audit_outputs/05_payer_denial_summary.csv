@@ -1,0 +1,7 @@
+payer_name,total_claims,denied_claims,denial_rate_pct,total_billed,total_paid,collection_rate_pct
+Medicare,1793,291,16.23,225757.75,156757.89,69.44
+BlueCross,1573,249,15.83,198241.75,138564.25,69.9
+Aetna,1652,251,15.19,206873.0,145182.36,70.18
+Cigna,1825,272,14.9,227736.0,160377.12,70.42
+UnitedHealthcare,1657,246,14.85,208682.25,146205.8,70.06
+Medicaid,1845,268,14.53,233440.0,165810.91,71.03

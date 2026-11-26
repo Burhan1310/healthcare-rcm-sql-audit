@@ -1,0 +1,493 @@
+claim_id,encounter_id,expected_charge,billed_amount,charge_variance,discrepancy_type
+CLM-000002,ENC-000002,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-000044,ENC-000045,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-000096,ENC-000096,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-000118,ENC-000118,185,185.0,0.0,Missing Patient Insurance ID
+CLM-000142,ENC-000143,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-000157,ENC-000157,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-000232,ENC-000231,30,30.0,0.0,Missing Patient Insurance ID
+CLM-000233,ENC-000232,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-000258,ENC-000258,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-000266,ENC-000266,120,120.0,0.0,Missing Patient Insurance ID
+CLM-000317,ENC-000316,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-000394,ENC-000397,95,95.0,0.0,Missing Patient Insurance ID
+CLM-000421,ENC-000423,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-000424,ENC-000426,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-000428,ENC-000430,120,120.0,0.0,Missing Patient Insurance ID
+CLM-000430,ENC-000432,150,150.0,0.0,Missing Patient Insurance ID
+CLM-000434,ENC-000437,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-000459,ENC-000464,65,65.0,0.0,Missing Patient Insurance ID
+CLM-000524,ENC-000532,185,185.0,0.0,Missing Patient Insurance ID
+CLM-000530,ENC-000538,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-000579,ENC-000587,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-000589,ENC-000598,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-000603,ENC-000613,185,185.0,0.0,Missing Patient Insurance ID
+CLM-000640,ENC-000653,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-000743,ENC-000759,95,95.0,0.0,Missing Patient Insurance ID
+CLM-000755,ENC-000771,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-000760,ENC-000775,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-000763,ENC-000778,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-000789,ENC-000806,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-000793,ENC-000810,30,30.0,0.0,Missing Patient Insurance ID
+CLM-000863,ENC-000881,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-000878,ENC-000896,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-000895,ENC-000913,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-000899,ENC-000917,150,150.0,0.0,Missing Patient Insurance ID
+CLM-000900,ENC-000918,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-000941,ENC-000960,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-000961,ENC-000978,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-000962,ENC-000978,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-001031,ENC-001048,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-001032,ENC-001049,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-001048,ENC-001066,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-001079,ENC-001099,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-001142,ENC-001165,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-001143,ENC-001166,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-001213,ENC-001242,185,185.0,0.0,Missing Patient Insurance ID
+CLM-001248,ENC-001280,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-001272,ENC-001304,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-001286,ENC-001318,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-001308,ENC-001343,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-001312,ENC-001347,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-001319,ENC-001355,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-001339,ENC-001376,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-001348,ENC-001384,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-001360,ENC-001397,30,30.0,0.0,Missing Patient Insurance ID
+CLM-001361,ENC-001398,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-001442,ENC-001481,240,240.0,0.0,Missing Patient Insurance ID
+CLM-001444,ENC-001483,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-001453,ENC-001493,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-001482,ENC-001522,240,240.0,0.0,Missing Patient Insurance ID
+CLM-001518,ENC-001559,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-001537,ENC-001578,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-001564,ENC-001604,150,150.0,0.0,Missing Patient Insurance ID
+CLM-001594,ENC-001634,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-001607,ENC-001649,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-001610,ENC-001652,95,95.0,0.0,Missing Patient Insurance ID
+CLM-001630,ENC-001673,240,240.0,0.0,Missing Patient Insurance ID
+CLM-001637,ENC-001680,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-001644,ENC-001687,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-001667,ENC-001711,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-001672,ENC-001716,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-001678,ENC-001721,120,120.0,0.0,Missing Patient Insurance ID
+CLM-001801,ENC-001850,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-001816,ENC-001866,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-001827,ENC-001877,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-001835,ENC-001886,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-001865,ENC-001915,65,65.0,0.0,Missing Patient Insurance ID
+CLM-001907,ENC-001958,95,95.0,0.0,Missing Patient Insurance ID
+CLM-001930,ENC-001982,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-001951,ENC-002003,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-001958,ENC-002011,150,150.0,0.0,Missing Patient Insurance ID
+CLM-001978,ENC-002033,185,185.0,0.0,Missing Patient Insurance ID
+CLM-001997,ENC-002051,95,95.0,0.0,Missing Patient Insurance ID
+CLM-002016,ENC-002070,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-002040,ENC-002094,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002058,ENC-002112,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-002069,ENC-002123,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-002070,ENC-002124,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-002075,ENC-002129,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002146,ENC-002197,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-002156,ENC-002207,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-002186,ENC-002237,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-002192,ENC-002243,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-002207,ENC-002258,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-002213,ENC-002264,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-002229,ENC-002280,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002246,ENC-002298,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-002257,ENC-002310,95,95.0,0.0,Missing Patient Insurance ID
+CLM-002313,ENC-002367,240,240.0,0.0,Missing Patient Insurance ID
+CLM-002325,ENC-002379,65,65.0,0.0,Missing Patient Insurance ID
+CLM-002334,ENC-002389,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-002340,ENC-002395,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-002414,ENC-002472,185,185.0,0.0,Missing Patient Insurance ID
+CLM-002460,ENC-002519,30,30.0,0.0,Missing Patient Insurance ID
+CLM-002472,ENC-002531,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-002484,ENC-002544,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-002492,ENC-002552,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002501,ENC-002563,120,120.0,0.0,Missing Patient Insurance ID
+CLM-002518,ENC-002582,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002550,ENC-002612,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-002574,ENC-002638,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-002626,ENC-002691,185,185.0,0.0,Missing Patient Insurance ID
+CLM-002630,ENC-002695,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-002684,ENC-002747,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-002733,ENC-002798,120,120.0,0.0,Missing Patient Insurance ID
+CLM-002742,ENC-002807,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-002764,ENC-002829,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-002785,ENC-002850,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-002809,ENC-002877,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-002845,ENC-002914,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-002852,ENC-002921,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-002857,ENC-002928,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-002871,ENC-002944,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-002876,ENC-002949,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-002879,ENC-002953,95,47.5,-47.5,Missing Patient Insurance ID
+CLM-002891,ENC-002966,95,128.25,33.25,Missing Patient Insurance ID
+CLM-002894,ENC-002969,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-002909,ENC-002984,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-002924,ENC-002999,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-002997,ENC-003073,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-003005,ENC-003082,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-003019,ENC-003096,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-003025,ENC-003102,150,150.0,0.0,Missing Patient Insurance ID
+CLM-003026,ENC-003103,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-003036,ENC-003114,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-003056,ENC-003136,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-003061,ENC-003141,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003064,ENC-003144,65,65.0,0.0,Missing Patient Insurance ID
+CLM-003113,ENC-003192,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-003118,ENC-003197,240,240.0,0.0,Missing Patient Insurance ID
+CLM-003119,ENC-003198,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-003147,ENC-003227,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-003148,ENC-003228,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-003177,ENC-003257,150,150.0,0.0,Missing Patient Insurance ID
+CLM-003185,ENC-003266,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-003215,ENC-003296,30,30.0,0.0,Missing Patient Insurance ID
+CLM-003219,ENC-003300,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-003274,ENC-003355,65,65.0,0.0,Missing Patient Insurance ID
+CLM-003315,ENC-003397,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-003319,ENC-003401,65,65.0,0.0,Missing Patient Insurance ID
+CLM-003353,ENC-003437,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-003354,ENC-003438,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-003359,ENC-003443,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-003372,ENC-003457,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-003395,ENC-003480,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-003411,ENC-003495,95,95.0,0.0,Missing Patient Insurance ID
+CLM-003412,ENC-003495,95,95.0,0.0,Missing Patient Insurance ID
+CLM-003436,ENC-003518,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-003438,ENC-003520,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-003444,ENC-003525,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-003449,ENC-003530,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-003462,ENC-003543,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-003507,ENC-003595,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003527,ENC-003616,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-003528,ENC-003618,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-003529,ENC-003619,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-003533,ENC-003623,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003537,ENC-003627,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-003543,ENC-003634,65,65.0,0.0,Missing Patient Insurance ID
+CLM-003544,ENC-003635,95,95.0,0.0,Missing Patient Insurance ID
+CLM-003554,ENC-003644,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-003576,ENC-003663,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-003628,ENC-003716,150,150.0,0.0,Missing Patient Insurance ID
+CLM-003642,ENC-003731,95,95.0,0.0,Missing Patient Insurance ID
+CLM-003649,ENC-003738,65,65.0,0.0,Missing Patient Insurance ID
+CLM-003681,ENC-003769,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003698,ENC-003787,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-003735,ENC-003823,30,30.0,0.0,Missing Patient Insurance ID
+CLM-003737,ENC-003825,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-003772,ENC-003860,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-003836,ENC-003925,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003845,ENC-003932,185,185.0,0.0,Missing Patient Insurance ID
+CLM-003856,ENC-003943,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-003892,ENC-003980,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-003898,ENC-003986,95,95.0,0.0,Missing Patient Insurance ID
+CLM-003950,ENC-004040,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-003956,ENC-004047,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-003989,ENC-004079,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-003990,ENC-004079,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-004005,ENC-004093,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-004034,ENC-004123,30,30.0,0.0,Missing Patient Insurance ID
+CLM-004057,ENC-004147,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-004062,ENC-004152,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004106,ENC-004198,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-004107,ENC-004199,65,65.0,0.0,Missing Patient Insurance ID
+CLM-004123,ENC-004214,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004124,ENC-004214,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004171,ENC-004263,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004172,ENC-004263,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004205,ENC-004296,65,65.0,0.0,Missing Patient Insurance ID
+CLM-004206,ENC-004297,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-004225,ENC-004316,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-004260,ENC-004352,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-004300,ENC-004393,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-004348,ENC-004441,150,150.0,0.0,Missing Patient Insurance ID
+CLM-004353,ENC-004446,240,240.0,0.0,Missing Patient Insurance ID
+CLM-004400,ENC-004493,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-004403,ENC-004496,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-004411,ENC-004504,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-004437,ENC-004530,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-004488,ENC-004582,120,120.0,0.0,Missing Patient Insurance ID
+CLM-004535,ENC-004632,30,30.0,0.0,Missing Patient Insurance ID
+CLM-004551,ENC-004649,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-004561,ENC-004658,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-004597,ENC-004695,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-004615,ENC-004711,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-004619,ENC-004715,120,120.0,0.0,Missing Patient Insurance ID
+CLM-004652,ENC-004746,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-004709,ENC-004805,30,30.0,0.0,Missing Patient Insurance ID
+CLM-004734,ENC-004829,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-004740,ENC-004835,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-004767,ENC-004862,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-004781,ENC-004876,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-004782,ENC-004877,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-004799,ENC-004894,65,65.0,0.0,Missing Patient Insurance ID
+CLM-004805,ENC-004900,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-004845,ENC-004941,95,95.0,0.0,Missing Patient Insurance ID
+CLM-004852,ENC-004949,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-004892,ENC-004991,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-004900,ENC-004999,120,120.0,0.0,Missing Patient Insurance ID
+CLM-004928,ENC-005025,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-004957,ENC-005054,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-004962,ENC-005059,65,65.0,0.0,Missing Patient Insurance ID
+CLM-004972,ENC-005069,95,95.0,0.0,Missing Patient Insurance ID
+CLM-004994,ENC-005091,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-005006,ENC-005103,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-005056,ENC-005153,95,95.0,0.0,Missing Patient Insurance ID
+CLM-005076,ENC-005173,30,30.0,0.0,Missing Patient Insurance ID
+CLM-005098,ENC-005195,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-005103,ENC-005199,150,150.0,0.0,Missing Patient Insurance ID
+CLM-005117,ENC-005211,65,65.0,0.0,Missing Patient Insurance ID
+CLM-005118,ENC-005212,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-005120,ENC-005214,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-005129,ENC-005222,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-005142,ENC-005236,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-005154,ENC-005248,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-005165,ENC-005259,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-005221,ENC-005314,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-005251,ENC-005345,240,240.0,0.0,Missing Patient Insurance ID
+CLM-005333,ENC-005429,185,185.0,0.0,Missing Patient Insurance ID
+CLM-005338,ENC-005434,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-005339,ENC-005434,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-005342,ENC-005437,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-005343,ENC-005437,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-005352,ENC-005446,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-005359,ENC-005454,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-005456,ENC-005553,240,240.0,0.0,Missing Patient Insurance ID
+CLM-005460,ENC-005557,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-005471,ENC-005568,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-005484,ENC-005581,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-005487,ENC-005584,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-005521,ENC-005617,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-005524,ENC-005620,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-005584,ENC-005678,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-005601,ENC-005694,120,120.0,0.0,Missing Patient Insurance ID
+CLM-005736,ENC-005824,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-005767,ENC-005854,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-005773,ENC-005860,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-005785,ENC-005872,185,185.0,0.0,Missing Patient Insurance ID
+CLM-005806,ENC-005893,120,120.0,0.0,Missing Patient Insurance ID
+CLM-005818,ENC-005905,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-005825,ENC-005911,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-005836,ENC-005922,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-005846,ENC-005932,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-005929,ENC-006013,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-006011,ENC-006095,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-006012,ENC-006096,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-006014,ENC-006098,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-006031,ENC-006114,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-006055,ENC-006137,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-006062,ENC-006144,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-006066,ENC-006148,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-006081,ENC-006163,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-006096,ENC-006179,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-006131,ENC-006213,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-006161,ENC-006243,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-006185,ENC-006267,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-006197,ENC-006280,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-006198,ENC-006281,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-006206,ENC-006289,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-006252,ENC-006335,95,95.0,0.0,Missing Patient Insurance ID
+CLM-006262,ENC-006345,30,30.0,0.0,Missing Patient Insurance ID
+CLM-006265,ENC-006348,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-006268,ENC-006351,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-006279,ENC-006363,185,185.0,0.0,Missing Patient Insurance ID
+CLM-006290,ENC-006374,150,75.0,-75.0,Missing ICD-10 Diagnosis
+CLM-006308,ENC-006391,240,240.0,0.0,Missing Patient Insurance ID
+CLM-006357,ENC-006440,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-006433,ENC-006517,95,95.0,0.0,Missing Patient Insurance ID
+CLM-006442,ENC-006526,185,185.0,0.0,Missing Patient Insurance ID
+CLM-006471,ENC-006557,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-006482,ENC-006567,65,65.0,0.0,Missing Patient Insurance ID
+CLM-006501,ENC-006587,65,65.0,0.0,Missing Patient Insurance ID
+CLM-006502,ENC-006587,65,65.0,0.0,Missing Patient Insurance ID
+CLM-006507,ENC-006592,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-006511,ENC-006596,65,65.0,0.0,Missing Patient Insurance ID
+CLM-006527,ENC-006613,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-006547,ENC-006635,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-006550,ENC-006639,120,120.0,0.0,Missing Patient Insurance ID
+CLM-006555,ENC-006644,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-006586,ENC-006676,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-006596,ENC-006687,120,120.0,0.0,Missing Patient Insurance ID
+CLM-006604,ENC-006695,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-006645,ENC-006736,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-006681,ENC-006772,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-006682,ENC-006773,95,95.0,0.0,Missing Patient Insurance ID
+CLM-006715,ENC-006808,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-006717,ENC-006810,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-006762,ENC-006856,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-006806,ENC-006901,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-006828,ENC-006922,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-006849,ENC-006943,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-006888,ENC-006982,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-006953,ENC-007050,150,150.0,0.0,Missing Patient Insurance ID
+CLM-006961,ENC-007059,65,65.0,0.0,Missing Patient Insurance ID
+CLM-007026,ENC-007124,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-007027,ENC-007125,30,30.0,0.0,Missing Patient Insurance ID
+CLM-007040,ENC-007138,150,75.0,-75.0,Missing Patient Insurance ID
+CLM-007052,ENC-007150,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-007060,ENC-007158,120,120.0,0.0,Missing Patient Insurance ID
+CLM-007069,ENC-007167,120,120.0,0.0,Missing Patient Insurance ID
+CLM-007070,ENC-007167,120,120.0,0.0,Missing Patient Insurance ID
+CLM-007077,ENC-007177,120,120.0,0.0,Missing Patient Insurance ID
+CLM-007116,ENC-007215,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-007119,ENC-007218,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-007120,ENC-007219,240,240.0,0.0,Missing Patient Insurance ID
+CLM-007125,ENC-007224,65,65.0,0.0,Missing Patient Insurance ID
+CLM-007178,ENC-007277,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-007179,ENC-007278,185,185.0,0.0,Missing Patient Insurance ID
+CLM-007196,ENC-007297,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-007206,ENC-007307,95,95.0,0.0,Missing Patient Insurance ID
+CLM-007262,ENC-007365,65,32.5,-32.5,Billed vs Expected Charge Mismatch
+CLM-007289,ENC-007392,240,240.0,0.0,Missing Patient Insurance ID
+CLM-007298,ENC-007401,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-007304,ENC-007407,95,95.0,0.0,Missing Patient Insurance ID
+CLM-007359,ENC-007464,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-007366,ENC-007471,240,240.0,0.0,Missing Patient Insurance ID
+CLM-007396,ENC-007502,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-007435,ENC-007540,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-007505,ENC-007610,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-007515,ENC-007621,30,40.5,10.5,Billed vs Expected Charge Mismatch
+CLM-007534,ENC-007641,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-007581,ENC-007688,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-007595,ENC-007702,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-007611,ENC-007719,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-007628,ENC-007736,120,120.0,0.0,Missing Patient Insurance ID
+CLM-007634,ENC-007742,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-007636,ENC-007744,150,150.0,0.0,Missing Patient Insurance ID
+CLM-007660,ENC-007769,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-007675,ENC-007785,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-007766,ENC-007879,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-007777,ENC-007890,185,185.0,0.0,Missing Patient Insurance ID
+CLM-007808,ENC-007921,185,185.0,0.0,Missing Patient Insurance ID
+CLM-007811,ENC-007924,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-007849,ENC-007965,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-007856,ENC-007972,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-007895,ENC-008012,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-007906,ENC-008022,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-007907,ENC-008022,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-007992,ENC-008107,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-008010,ENC-008126,240,240.0,0.0,Missing Patient Insurance ID
+CLM-008039,ENC-008153,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-008042,ENC-008156,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-008114,ENC-008231,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-008170,ENC-008288,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-008183,ENC-008301,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-008214,ENC-008333,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-008261,ENC-008381,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-008297,ENC-008417,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-008415,ENC-008541,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-008426,ENC-008552,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-008436,ENC-008563,240,240.0,0.0,Missing Patient Insurance ID
+CLM-008448,ENC-008575,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-008457,ENC-008584,120,120.0,0.0,Missing Patient Insurance ID
+CLM-008469,ENC-008596,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-008491,ENC-008618,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-008512,ENC-008639,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-008525,ENC-008652,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-008566,ENC-008691,65,65.0,0.0,Missing Patient Insurance ID
+CLM-008580,ENC-008705,150,150.0,0.0,Missing Patient Insurance ID
+CLM-008591,ENC-008717,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-008612,ENC-008740,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-008626,ENC-008754,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-008636,ENC-008764,150,150.0,0.0,Missing Patient Insurance ID
+CLM-008660,ENC-008789,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-008701,ENC-008829,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-008712,ENC-008839,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-008713,ENC-008840,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-008751,ENC-008879,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-008764,ENC-008892,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-008780,ENC-008908,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-008789,ENC-008917,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-008810,ENC-008938,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-008824,ENC-008954,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-008826,ENC-008956,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-008827,ENC-008957,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-008829,ENC-008959,30,30.0,0.0,Missing Patient Insurance ID
+CLM-008844,ENC-008974,185,185.0,0.0,Missing Patient Insurance ID
+CLM-008851,ENC-008981,65,65.0,0.0,Missing ICD-10 Diagnosis
+CLM-008872,ENC-009004,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-008887,ENC-009018,185,185.0,0.0,Missing Patient Insurance ID
+CLM-008889,ENC-009020,185,185.0,0.0,Missing Patient Insurance ID
+CLM-008895,ENC-009027,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-008928,ENC-009063,240,240.0,0.0,Missing Patient Insurance ID
+CLM-008939,ENC-009074,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-008953,ENC-009088,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-008955,ENC-009090,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-008981,ENC-009116,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-008982,ENC-009117,30,15.0,-15.0,Missing Patient Insurance ID
+CLM-009002,ENC-009137,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-009014,ENC-009149,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009023,ENC-009158,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-009049,ENC-009185,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-009052,ENC-009188,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-009055,ENC-009191,150,75.0,-75.0,Billed vs Expected Charge Mismatch
+CLM-009108,ENC-009245,185,185.0,0.0,Missing Patient Insurance ID
+CLM-009126,ENC-009262,185,185.0,0.0,Missing Patient Insurance ID
+CLM-009127,ENC-009263,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-009152,ENC-009288,95,47.5,-47.5,Billed vs Expected Charge Mismatch
+CLM-009191,ENC-009327,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009250,ENC-009386,240,240.0,0.0,Missing Patient Insurance ID
+CLM-009257,ENC-009394,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-009299,ENC-009438,150,150.0,0.0,Missing Patient Insurance ID
+CLM-009306,ENC-009445,185,185.0,0.0,Missing Patient Insurance ID
+CLM-009322,ENC-009461,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-009343,ENC-009482,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009352,ENC-009490,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-009367,ENC-009503,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-009411,ENC-009546,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-009444,ENC-009580,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-009455,ENC-009591,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-009475,ENC-009612,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-009483,ENC-009620,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-009517,ENC-009654,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009535,ENC-009671,240,240.0,0.0,Missing Patient Insurance ID
+CLM-009546,ENC-009682,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-009556,ENC-009693,240,240.0,0.0,Missing Patient Insurance ID
+CLM-009626,ENC-009765,95,95.0,0.0,Missing ICD-10 Diagnosis
+CLM-009628,ENC-009767,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-009632,ENC-009771,30,30.0,0.0,Missing Patient Insurance ID
+CLM-009645,ENC-009784,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-009652,ENC-009791,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-009696,ENC-009836,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-009726,ENC-009867,150,150.0,0.0,Missing Patient Insurance ID
+CLM-009731,ENC-009872,185,185.0,0.0,Missing ICD-10 Diagnosis
+CLM-009745,ENC-009886,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-009747,ENC-009888,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-009748,ENC-009889,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009796,ENC-009938,120,120.0,0.0,Missing Patient Insurance ID
+CLM-009800,ENC-009942,185,185.0,0.0,Missing Patient Insurance ID
+CLM-009803,ENC-009945,185,185.0,0.0,Missing Patient Insurance ID
+CLM-009813,ENC-009955,240,120.0,-120.0,Billed vs Expected Charge Mismatch
+CLM-009822,ENC-009964,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-009852,ENC-009993,120,162.0,42.0,Billed vs Expected Charge Mismatch
+CLM-009856,ENC-009997,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-009920,ENC-010064,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-009938,ENC-010082,65,65.0,0.0,Missing Patient Insurance ID
+CLM-009944,ENC-010088,30,15.0,-15.0,Billed vs Expected Charge Mismatch
+CLM-009948,ENC-010092,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-009981,ENC-010126,95,95.0,0.0,Missing Patient Insurance ID
+CLM-009982,ENC-010127,65,65.0,0.0,Missing Patient Insurance ID
+CLM-009988,ENC-010133,240,240.0,0.0,Missing ICD-10 Diagnosis
+CLM-010003,ENC-010149,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-010004,ENC-010150,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-010015,ENC-010162,30,30.0,0.0,Missing Patient Insurance ID
+CLM-010038,ENC-010187,95,95.0,0.0,Missing Patient Insurance ID
+CLM-010049,ENC-010200,120,120.0,0.0,Missing ICD-10 Diagnosis
+CLM-010065,ENC-010216,185,249.75,64.75,Billed vs Expected Charge Mismatch
+CLM-010113,ENC-010265,120,120.0,0.0,Missing Patient Insurance ID
+CLM-010115,ENC-010267,95,128.25,33.25,Billed vs Expected Charge Mismatch
+CLM-010139,ENC-010292,240,324.0,84.0,Billed vs Expected Charge Mismatch
+CLM-010158,ENC-010311,65,87.75,22.75,Billed vs Expected Charge Mismatch
+CLM-010169,ENC-010323,150,202.5,52.5,Billed vs Expected Charge Mismatch
+CLM-010174,ENC-010328,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-010180,ENC-010335,185,92.5,-92.5,Billed vs Expected Charge Mismatch
+CLM-010213,ENC-010367,120,60.0,-60.0,Billed vs Expected Charge Mismatch
+CLM-010230,ENC-010385,120,120.0,0.0,Missing Patient Insurance ID
+CLM-010246,ENC-010401,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-010293,ENC-010447,30,30.0,0.0,Missing Patient Insurance ID
+CLM-010298,ENC-010452,150,150.0,0.0,Missing ICD-10 Diagnosis
+CLM-010304,ENC-010458,30,30.0,0.0,Missing ICD-10 Diagnosis
+CLM-010314,ENC-010469,185,185.0,0.0,Missing Patient Insurance ID
+CLM-010326,ENC-010481,120,60.0,-60.0,Billed vs Expected Charge Mismatch

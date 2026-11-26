@@ -1,0 +1,5 @@
+aging_bucket,pending_claims,pending_ar_amount,avg_days_pending
+0-30 Days,60,8014.75,21.5
+31-60 Days,84,10445.75,43.5
+61-90 Days,78,10810.0,74.4
+90+ Days,574,71857.75,187.8
